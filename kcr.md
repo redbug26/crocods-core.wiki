@@ -10,7 +10,7 @@ The existing file format are not enough.
 I want:
 * Quick start:
     * I don’t need the splash screen
-    * I don’t want to type the RUN »  things
+    * I don’t want to type the **RUN"** things
 * To play with a joystick. Some game need keyboard to select the Joystick (eg., on Boulderdash, you need to type the Enter key to begin to play)
 
 What I propose is the .kcr file format.
