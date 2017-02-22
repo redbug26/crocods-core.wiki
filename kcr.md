@@ -15,7 +15,7 @@ I want:
 
 What I propose is the .kcr file format.
 
-.kcr contains 4 files.
+.kcr is a zipped archive that contains 4 files.
 
 * capture.png: a screenshot from the game
 * disk.dsk: the main disk
