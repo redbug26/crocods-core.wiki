@@ -17,7 +17,7 @@ What I propose is the .kcr file format.
 
 .kcr is a zipped archive that contains 4 files.
 
-* capture.png: a screenshot from the game
+* capture.gif: a screenshot from the game (used for a splash screen for instance)
 * disk.dsk: the main disk
 * snapshot.sna: the state from where the game will begins
 * settings.ini: some key mapping.
